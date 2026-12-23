@@ -172,6 +172,22 @@ footer .frase{color:var(--cinza);font-style:italic;margin-top:6px}
 footer nav{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:center;margin:26px 0;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:600;letter-spacing:.08em}
 footer nav a{min-height:44px;display:inline-flex;align-items:center}
 footer nav a:hover{color:var(--laranja-claro)}
+.fonte{display:inline-flex;align-items:center;min-height:44px;color:var(--laranja-claro);font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.fonte:hover{text-decoration:underline}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tag{border:1px solid var(--laranja-queimado);border-radius:999px;padding:6px 14px;font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.95rem;color:var(--branco)}
+.integrantes{display:grid;gap:14px;margin-top:36px}
+@media(min-width:720px){.integrantes{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.integrantes{grid-template-columns:repeat(3,1fr)}}
+.integrante{background:var(--grafite2);border:1px solid var(--linha);border-left:5px solid var(--laranja-queimado);border-radius:var(--raio);padding:18px 20px}
+.integrante h3{font-size:1.25rem}
+.integrante p{color:var(--cinza);font-size:.95rem;margin-top:4px}
+a.gal-item{cursor:pointer}
+a.gal-item:hover{border-color:var(--laranja)}
+.gal-item figcaption small{color:#d8d2c8}
+.irmaos{display:grid;gap:18px;margin-top:36px}
+@media(min-width:720px){.irmaos{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){nav.desktop{gap:18px;font-size:.98rem}}
 .direitos{color:#7d786f;font-size:.9rem;border-top:1px solid var(--linha);padding-top:22px;max-width:900px;margin:0 auto}
 </style>
 </head>
@@ -226,6 +242,8 @@ footer nav a:hover{color:var(--laranja-claro)}
       <a href="#sobre">O Clube</a>
       <a href="#pilares">Pilares</a>
       <a href="#diretoria">Diretoria</a>
+      <a href="#na-estrada">Na Estrada</a>
+      <a href="#integrantes">Integrantes</a>
       <a href="#galeria">Galeria</a>
       <a href="#agenda">Agenda</a>
       <a href="#como-entrar">Como Entrar</a>
@@ -240,6 +258,8 @@ footer nav a:hover{color:var(--laranja-claro)}
   <a href="#sobre">O Clube</a>
   <a href="#pilares">Os 4 Pilares</a>
   <a href="#diretoria">Diretoria</a>
+  <a href="#na-estrada">Na Estrada / Rolês Realizados</a>
+  <a href="#integrantes">Integrantes nos Desafios</a>
   <a href="#galeria">Galeria</a>
   <a href="#agenda">Agenda / Rolês</a>
   <a href="#noticias">Notícias</a>
@@ -271,15 +291,20 @@ footer nav a:hover{color:var(--laranja-claro)}
     <div class="sobre-txt reveal">
       <p class="kicker">Sobre o clube</p>
       <h2>Nascidos para <span class="destaque">rodar</span></h2>
-      <!-- EDITAR TEXTO: história e proposta do clube -->
-      <p>O <strong>BIKERS NA ESTRADA M.C</strong> é um motoclube do <strong>Rio de Janeiro</strong> formado por gente que vive a estrada de verdade: comboio organizado, respeito entre irmãos e a certeza de que <strong>um bom motociclista se faz na estrada</strong> — quilômetro a quilômetro, rolê a rolê.</p>
-      <p>Aqui não importa a cilindrada, a marca nem o ano da moto. <strong>O importante é andar de moto e ser feliz</strong>, com responsabilidade, conduta e irmandade dentro e fora do colete.</p>
-      <p>História completa do clube: <span class="editar">[EDITAR — ano de fundação, como o clube nasceu e marcos importantes]</span></p>
+      <!-- Textos cruzados do Instagram oficial @bikersnaestrada22 e de fontes públicas (ver dados-clube.json) -->
+      <p>O <strong>BIKERS NA ESTRADA M.C</strong> tem base no <strong>Rio de Janeiro, Brasil</strong> — é assim que o próprio clube se apresenta no Instagram oficial, com o lema <strong>“Um bom motociclista se faz na estrada”</strong> e a regra que virou marca da casa: <strong>“A regra é andar de moto e ser feliz... simples, assim!”</strong></p>
+      <p>Aqui <strong>não importa a cilindrada</strong>, a marca nem o ano da moto: o importante é andar de moto e ser feliz, com respeito, igualdade, honra e irmandade. É a <strong>família Bikers</strong> — linguagem que o clube usa nas próprias publicações, celebrando aniversários dos irmãos, confraternizações e cada quilômetro rodado junto.</p>
+      <p>A estrada do clube passa por <strong>Maricá, Cachoeiras de Macacu, Macaé e o Dedo de Deus</strong>, entre outros destinos do estado, e os integrantes encaram desafios oficiais do <strong>Caminhos de Motos</strong> desde 2024 — Serra &amp; Mar, 7 Serras, Guerreiros do Norte e Barões do Café — com certificados e nomes registrados publicamente.</p>
+      <p>História completa do clube: <span class="editar">[EDITAR — ano de fundação, como o clube nasceu e sede, para confirmar com a diretoria]</span></p>
+      <div class="tags" aria-label="Destinos e desafios do clube">
+        <span class="tag">Maricá</span><span class="tag">Cachoeiras de Macacu</span><span class="tag">Macaé</span>
+        <span class="tag">Dedo de Deus</span><span class="tag">Desafios Caminhos de Motos</span>
+      </div>
       <p style="margin-top:26px"><a class="btn btn-vazado" href="#como-entrar">Como fazer parte</a></p>
     </div>
     <!-- EDITAR FOTO: troque este bloco pela foto real do comboio -->
     <figure class="foto-css reveal">
-      <figcaption>Comboio na estrada <span>[EDITAR — foto do clube]</span></figcaption>
+      <figcaption>Na estrada com a família Bikers <span>— fotos reais no Instagram</span></figcaption>
     </figure>
   </div>
 </section>
@@ -316,12 +341,81 @@ footer nav a:hover{color:var(--laranja-claro)}
       <p>Fundador e presidente do BIKERS NA ESTRADA M.C - RJ. <span class="editar">[EDITAR — texto curto sobre o presidente e foto oficial]</span></p>
     </article>
     <div class="grid grid-4">
-      <!-- EDITAR DIRETORIA: troque [EDITAR] pelo nome/apelido e a foto de cada cargo -->
+      <!-- EDITAR DIRETORIA: troque [EDITAR] pelo nome/apelido e a foto de cada cargo.
+           Cadu confirmado como Diretor Social em legenda oficial do Instagram do clube. -->
+      <article class="card membro reveal"><div class="avatar" aria-hidden="true">🏍️</div><p class="cargo">Diretor Social</p><p class="nome">Cadu</p><p>Fonte: legenda oficial do <a class="fonte" href="https://www.instagram.com/bikersnaestrada22" target="_blank" rel="noopener">Instagram do clube</a></p></article>
       <article class="card membro reveal"><div class="avatar" aria-hidden="true">🏍️</div><p class="cargo">Vice-Presidente</p><p class="nome editar">[EDITAR]</p></article>
       <article class="card membro reveal"><div class="avatar" aria-hidden="true">🏍️</div><p class="cargo">Diretor de Disciplina</p><p class="nome editar">[EDITAR]</p></article>
       <article class="card membro reveal"><div class="avatar" aria-hidden="true">🏍️</div><p class="cargo">Secretário</p><p class="nome editar">[EDITAR]</p></article>
       <article class="card membro reveal"><div class="avatar" aria-hidden="true">🏍️</div><p class="cargo">Tesoureiro</p><p class="nome editar">[EDITAR]</p></article>
     </div>
+  </div>
+</section>
+
+
+<!-- ================= NA ESTRADA / ROLÊS REALIZADOS ================= -->
+<section id="na-estrada" class="alt">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker">Na estrada</p>
+      <h2>Rolês <span class="destaque">realizados</span></h2>
+      <p class="lead">Registro público da estrada da família Bikers: eventos, desafios oficiais do Caminhos de Motos, visitas a clubes irmãos e confraternizações — cada card com a fonte.</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card ride reveal"><p class="data">21/12/2026</p><h3>Rolê Dedo de Deus</h3><p>Grupo de colete no mirante do Dedo de Deus / Dois Irmãos, com parada em restaurante rústico e rio/cachoeira.</p><a class="fonte" href="https://www.instagram.com/bikersnaestrada22/p/DhOPXDhEifB/" target="_blank" rel="noopener">Ver no Instagram →</a></article>
+      <article class="card ride reveal"><p class="data">30/11/2026</p><h3>Confraternização de fim de ano</h3><p>Confraternização dos Bikers na Estrada em Cachoeiras de Macacu: banner do clube, churrasco e grupo grande reunido.</p><a class="fonte" href="https://www.instagram.com/bikersnaestrada22/p/DgX6C-olV4X/" target="_blank" rel="noopener">Ver no Instagram →</a></article>
+      <article class="card ride reveal"><p class="data">01/11/2026</p><h3>Evento em Maricá</h3><p>Evento/rolê do clube em Maricá/RJ, registrado no Instagram oficial.</p><a class="fonte" href="https://www.instagram.com/bikersnaestrada22/p/DfNFofyFXSw/" target="_blank" rel="noopener">Ver no Instagram →</a></article>
+      <article class="card ride reveal"><p class="data">02/05/2026</p><h3>Desafio Barões do Café — Nobre 051</h3><p>Rick Fortunato, Carlos Eduardo, Dionisio Marques, Charlles Chafin e Jalline Ramos certificados no desafio do Caminhos de Motos.</p><a class="fonte" href="https://caminhosdemotos.com.br/desafio-baroes-do-cafe-pagina-2/" target="_blank" rel="noopener">Fonte: Caminhos de Motos →</a></article>
+      <article class="card ride reveal"><p class="data">Jan/2026</p><h3>Visita ao Black Skull MC</h3><p>Visita aos irmãos do Black Skull MC Rio de Janeiro: sede/bar do clube irmão e parede de patches.</p><a class="fonte" href="https://www.instagram.com/bikersnaestrada22" target="_blank" rel="noopener">Ver no Instagram →</a></article>
+      <article class="card ride reveal"><p class="data">Out/2026</p><h3>Encontro com Corujas MC Federadas RJ</h3><p>Encontro com os irmãos do Corujas MC Federadas RJ, parede de patches de clubes do Brasil e banda ao vivo.</p><a class="fonte" href="https://www.instagram.com/bikersnaestrada22" target="_blank" rel="noopener">Ver no Instagram →</a></article>
+      <article class="card ride reveal"><p class="data">07/11/2025</p><h3>Desafio Serra &amp; Mar — Desbravador 159</h3><p>Rick Fortunato, Alex Araújo, Angelica Costa e Carlos Eduardo Barbosa no Desafio RJxSP Serra &amp; Mar.</p><a class="fonte" href="https://caminhosdemotos.com.br/desafio-rjxsp-de-serra-e-mar-pagina-3/" target="_blank" rel="noopener">Fonte: Caminhos de Motos →</a></article>
+      <article class="card ride reveal"><p class="data">10–12/10/2025</p><h3>Macaé Moto Week</h3><p>Sete integrantes sob o arco do Macaé Moto Week: “Andar de moto e ser feliz!”</p><a class="fonte" href="https://www.instagram.com/bikersnaestrada22" target="_blank" rel="noopener">Ver no Instagram →</a></article>
+      <article class="card ride reveal"><p class="data">20/02/2025</p><h3>Desafio 7 Serras — Sobreviventes 457</h3><p>Cadu, Kuririn e Baraldo certificados Sobreviventes 457, com foto em Praia Vermelha/Boa Viagem, Niterói/RJ.</p><a class="fonte" href="https://caminhosdemotos.com.br/desafio-das-7-serras-pagina-5/" target="_blank" rel="noopener">Fonte: Caminhos de Motos →</a></article>
+      <article class="card ride reveal"><p class="data">18/01/2025</p><h3>Guerreiros do Norte — Guerreiro 012</h3><p>Rick Fortunato certificado Guerreiro 012 no Desafio Guerreiros do Norte.</p><a class="fonte" href="https://caminhosdemotos.com.br/desafio-guerreiros-do-norte-versao-tradicional/" target="_blank" rel="noopener">Fonte: Caminhos de Motos →</a></article>
+      <article class="card ride reveal"><p class="data">15/06/2024</p><h3>Desafio Serra &amp; Mar — Desbravador 051</h3><p>Russo, Daiana, Maradona e Carlos Strufaldi entre os primeiros certificados do clube no Desafio RJxSP Serra &amp; Mar.</p><a class="fonte" href="https://caminhosdemotos.com.br/desafio-rjsp-de-serra-e-mar-pagina-2/" target="_blank" rel="noopener">Fonte: Caminhos de Motos →</a></article>
+      <article class="card ride reveal"><p class="data">13/07/2024</p><h3>Desafio 7 Serras — Sobrevivente 371</h3><p>Rick Fortunato certificado Sobrevivente 371 no Desafio das 7 Serras, de Yamaha Fazer 250.</p><a class="fonte" href="https://caminhosdemotos.com.br/desafio-das-7-serras-pagina-5/" target="_blank" rel="noopener">Fonte: Caminhos de Motos →</a></article>
+    </div>
+
+    <div class="reveal" style="margin-top:56px">
+      <p class="kicker">Irmandade</p>
+      <h2>Clubes <span class="destaque">irmãos</span></h2>
+      <p class="lead">Clubes citados publicamente em visitas e encontros com o BIKERS NA ESTRADA M.C:</p>
+    </div>
+    <div class="irmaos">
+      <article class="card reveal"><h3>Black Skull MC — RJ</h3><p>Clube irmão visitado pelo Bikers na Estrada em janeiro de 2026, na sede/bar do clube, com parede de patches.</p></article>
+      <article class="card reveal"><h3>Corujas MC Federadas — RJ</h3><p>Encontro registrado em outubro de 2026, com parede de patches de clubes de todo o Brasil e banda ao vivo.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INTEGRANTES NOS DESAFIOS ================= -->
+<section id="integrantes">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker">Família Bikers</p>
+      <h2>Integrantes nos <span class="destaque">desafios</span></h2>
+      <p class="lead">Integrantes citados publicamente nos desafios oficiais do Caminhos de Motos e nas publicações do clube — nome, moto e cidade como constam nas fontes, sem cargos inventados.</p>
+    </div>
+    <div class="integrantes">
+      <article class="integrante reveal"><h3>Russo</h3><p>Thiago de Oliveira · Yamaha XTZ 250 Ténéré · Itaguaí/RJ · Desbravador 051 (2024). Recebeu carteira de fundador honorário em reunião do clube.</p></article>
+      <article class="integrante reveal"><h3>Daiana</h3><p>Daiana da Costa · Yamaha XTZ 250 Ténéré · Itaguaí/RJ · Desbravador 051 (2024).</p></article>
+      <article class="integrante reveal"><h3>Maradona</h3><p>Geraldo de Souza · Honda CB 250 Twister · Niterói/RJ · Desbravador 051 (2024).</p></article>
+      <article class="integrante reveal"><h3>Carlos Strufaldi</h3><p>HaoJue Master Ride 150 · Maricá/RJ · Desbravador 051 (2024).</p></article>
+      <article class="integrante reveal"><h3>Rick Fortunato</h3><p>José Rick Fortunato · Royal Enfield Himalayan 450 · Rio Bonito/RJ · Desbravador 159, Nobre 051, Sobrevivente 371 e Guerreiro 012.</p></article>
+      <article class="integrante reveal"><h3>Alex Araújo</h3><p>Royal Enfield Meteor 350 · Rio de Janeiro/RJ · Desbravador 159 (2025).</p></article>
+      <article class="integrante reveal"><h3>Angelica Costa</h3><p>Royal Enfield Meteor 350 · Rio de Janeiro/RJ · Desbravador 159 (2025).</p></article>
+      <article class="integrante reveal"><h3>Carlos Eduardo Barbosa</h3><p>Yamaha Crosser S150/Z 150 · Rio de Janeiro/RJ · Desbravador 159 e Nobre 051.</p></article>
+      <article class="integrante reveal"><h3>Dionisio Marques</h3><p>Yamaha FZ25 · Rio de Janeiro/RJ · Nobre 051 (2026).</p></article>
+      <article class="integrante reveal"><h3>Charlles Chafin</h3><p>Honda XRE 190 Adventure · Rio Bonito/RJ · Nobre 051 (2026).</p></article>
+      <article class="integrante reveal"><h3>Jalline Ramos</h3><p>Honda XRE 190 Adventure · Rio de Janeiro/RJ · Nobre 051 (2026).</p></article>
+      <article class="integrante reveal"><h3>Cadu</h3><p>Diretor Social do clube · Sobrevivente 457 no Desafio 7 Serras (2025).</p></article>
+      <article class="integrante reveal"><h3>Kuririn</h3><p>Sobrevivente 457 no Desafio 7 Serras (2025), com Cadu e Baraldo.</p></article>
+      <article class="integrante reveal"><h3>Baraldo</h3><p>Sobrevivente 457 no Desafio 7 Serras (2025), com Cadu e Kuririn.</p></article>
+      <article class="integrante reveal"><h3>Popeye</h3><p>Irmão do clube, aniversário celebrado nas publicações oficiais.</p></article>
+      <article class="integrante reveal"><h3>Dexter</h3><p>Apelido visível em colete do clube nas publicações oficiais.</p></article>
+      <article class="integrante reveal"><h3>Penna</h3><p>Apelido visível em colete do clube nas publicações oficiais.</p></article>
+    </div>
+    <p style="margin-top:26px" class="reveal">Fontes: <a class="fonte" href="https://caminhosdemotos.com.br/desafio-rjsp-de-serra-e-mar-pagina-2/" target="_blank" rel="noopener">Caminhos de Motos</a> · <a class="fonte" href="https://www.instagram.com/bikersnaestrada22" target="_blank" rel="noopener">Instagram @bikersnaestrada22</a></p>
   </div>
 </section>
 
@@ -331,17 +425,17 @@ footer nav a:hover{color:var(--laranja-claro)}
     <div class="reveal">
       <p class="kicker">Galeria</p>
       <h2>Rolês, reuniões e <span class="destaque">encontros</span></h2>
-      <p class="lead">Os blocos abaixo são espaços reservados. <span class="editar">[EDITAR — substituir pelas fotos reais do clube]</span></p>
+      <p class="lead">Toque em um card para ver a foto real no Instagram oficial do clube. Crédito das fotos: <strong>@bikersnaestrada22</strong>.</p>
     </div>
     <!-- EDITAR FOTOS DA GALERIA: troque cada <figure> por
          <figure class="gal-item"><img src="foto.jpg" alt="Descrição"><figcaption>Legenda</figcaption></figure> -->
     <div class="galeria">
-      <figure class="gal-item g1 grande reveal"><figcaption>Comboio na estrada<small>[EDITAR — foto e legenda]</small></figcaption></figure>
-      <figure class="gal-item g2 reveal"><figcaption>Coletes do clube<small>[EDITAR — foto e legenda]</small></figcaption></figure>
-      <figure class="gal-item g3 reveal"><figcaption>Pôr do sol no rolê<small>[EDITAR — foto e legenda]</small></figcaption></figure>
-      <figure class="gal-item g4 reveal"><figcaption>Reunião do clube<small>[EDITAR — foto e legenda]</small></figcaption></figure>
-      <figure class="gal-item g5 reveal"><figcaption>Parada na estrada<small>[EDITAR — foto e legenda]</small></figcaption></figure>
-      <figure class="gal-item g6 reveal"><figcaption>Encontro de motoclubes<small>[EDITAR — foto e legenda]</small></figcaption></figure>
+      <a class="gal-item g1 grande reveal" href="https://www.instagram.com/bikersnaestrada22/p/DhOPXDhEifB/" target="_blank" rel="noopener"><figcaption>Rolê Dedo de Deus — 21/12/2026<small>Foto: @bikersnaestrada22 no Instagram</small></figcaption></a>
+      <a class="gal-item g2 reveal" href="https://www.instagram.com/bikersnaestrada22/p/DgX6C-olV4X/" target="_blank" rel="noopener"><figcaption>Confraternização de fim de ano — 30/11/2026<small>Foto: @bikersnaestrada22 no Instagram</small></figcaption></a>
+      <a class="gal-item g3 reveal" href="https://www.instagram.com/bikersnaestrada22/p/DfNFofyFXSw/" target="_blank" rel="noopener"><figcaption>Evento em Maricá — 01/11/2026<small>Foto: @bikersnaestrada22 no Instagram</small></figcaption></a>
+      <a class="gal-item g4 reveal" href="https://www.instagram.com/bikersnaestrada22/p/DgRGvdmlY6c/" target="_blank" rel="noopener"><figcaption>Encontro da família Bikers — 27/11/2026<small>Foto: @bikersnaestrada22 no Instagram</small></figcaption></a>
+      <a class="gal-item g5 reveal" href="https://www.instagram.com/bikersnaestrada22/p/De3AL1rqK-v/" target="_blank" rel="noopener"><figcaption>Aniversário da Daiana — 23/10/2026<small>Foto: @bikersnaestrada22 no Instagram</small></figcaption></a>
+      <a class="gal-item g6 reveal" href="https://www.instagram.com/bikersnaestrada22/p/Dgpp35tFaX4/" target="_blank" rel="noopener"><figcaption>Aniversário da Mãezona — 07/12/2026<small>Foto: @bikersnaestrada22 no Instagram</small></figcaption></a>
     </div>
     <p style="margin-top:30px" class="reveal"><a class="btn btn-laranja" href="https://www.instagram.com/bikersnaestrada22" target="_blank" rel="noopener">Ver fotos no @bikersnaestrada22</a></p>
   </div>
@@ -398,16 +492,10 @@ footer nav a:hover{color:var(--laranja-claro)}
     </div>
     <!-- EDITAR NOTÍCIAS: copie um card para publicar um aviso novo -->
     <div class="grid grid-2">
-      <article class="card aviso reveal">
-        <p class="data" style="font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--laranja-claro)">[EDITAR — data]</p>
-        <h3 style="margin-top:6px">[EDITAR — título do aviso]</h3>
-        <p><span class="editar">[EDITAR — texto da notícia ou aviso do clube]</span></p>
-      </article>
-      <article class="card aviso reveal">
-        <p class="data" style="font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--laranja-claro)">[EDITAR — data]</p>
-        <h3 style="margin-top:6px">[EDITAR — título do aviso]</h3>
-        <p><span class="editar">[EDITAR — texto da notícia ou aviso do clube]</span></p>
-      </article>
+      <article class="card aviso reveal"><p class="data" style="font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--laranja-claro)">21/12/2026</p><h3 style="margin-top:6px">Rolê Dedo de Deus</h3><p>A família Bikers rodou até o Dedo de Deus / Dois Irmãos, com parada para rio/cachoeira. Registro no Instagram oficial.</p><a class="fonte" href="https://www.instagram.com/bikersnaestrada22/p/DhOPXDhEifB/" target="_blank" rel="noopener">Ver o post →</a></article>
+      <article class="card aviso reveal"><p class="data" style="font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--laranja-claro)">07/12/2026</p><h3 style="margin-top:6px">Aniversário da Mãezona</h3><p>O clube celebrou o aniversário da Mãezona, figura querida da família Bikers na Estrada.</p><a class="fonte" href="https://www.instagram.com/bikersnaestrada22/p/Dgpp35tFaX4/" target="_blank" rel="noopener">Ver o post →</a></article>
+      <article class="card aviso reveal"><p class="data" style="font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--laranja-claro)">30/11/2026</p><h3 style="margin-top:6px">Confraternização de fim de ano</h3><p>Confraternização dos Bikers na Estrada em Cachoeiras de Macacu, com banner do clube, churrasco e a família reunida.</p><a class="fonte" href="https://www.instagram.com/bikersnaestrada22/p/DgX6C-olV4X/" target="_blank" rel="noopener">Ver o post →</a></article>
+      <article class="card aviso reveal"><p class="data" style="font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--laranja-claro)">23/10/2026</p><h3 style="margin-top:6px">Aniversário da Daiana</h3><p>“A família Bikers na estrada deseja tudo de bom pra você” — homenagem do clube à Daiana, integrante certificada no Desafio Serra &amp; Mar.</p><a class="fonte" href="https://www.instagram.com/bikersnaestrada22/p/De3AL1rqK-v/" target="_blank" rel="noopener">Ver o post →</a></article>
     </div>
   </div>
 </section>
@@ -513,13 +601,16 @@ footer nav a:hover{color:var(--laranja-claro)}
     <a href="#sobre">O Clube</a>
     <a href="#pilares">Pilares</a>
     <a href="#diretoria">Diretoria</a>
+    <a href="#na-estrada">Na Estrada</a>
+    <a href="#integrantes">Integrantes</a>
     <a href="#galeria">Galeria</a>
     <a href="#agenda">Agenda</a>
     <a href="#como-entrar">Como Entrar</a>
     <a href="#contato">Contato</a>
     <a href="https://www.instagram.com/bikersnaestrada22" target="_blank" rel="noopener">Instagram</a>
   </nav>
-  <p class="direitos">© <span id="ano">2026</span> BIKERS NA ESTRADA M.C - RJ · Rio de Janeiro, Brasil · Todos os direitos reservados.<br>Respeito · Igualdade · Honra · Irmandade</p>
+  <p class="direitos">© <span id="ano">2026</span> BIKERS NA ESTRADA M.C - RJ · Rio de Janeiro, Brasil · Todos os direitos reservados.<br>Respeito · Igualdade · Honra · Irmandade<br>
+  Informações e fotos cruzadas de fontes públicas: <a href="https://www.instagram.com/bikersnaestrada22" target="_blank" rel="noopener" style="color:var(--laranja-claro)">Instagram @bikersnaestrada22</a> e <a href="https://caminhosdemotos.com.br/desafio-rjsp-de-serra-e-mar-pagina-2/" target="_blank" rel="noopener" style="color:var(--laranja-claro)">Caminhos de Motos</a> (dez/2026). Base de dados do clube: <a href="dados-clube.json" style="color:var(--laranja-claro)">dados-clube.json</a>.</p>
 </footer>
 
 <script>
