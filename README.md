@@ -8,63 +8,41 @@ Site de uma página do motoclube **BIKERS NA ESTRADA M.C - RJ** (Rio de Janeiro,
 - **Pilares:** Respeito, Igualdade, Honra e Irmandade
 - **Instagram oficial:** [@bikersnaestrada22](https://www.instagram.com/bikersnaestrada22)
 
-## Sobre este repositório
+## Sobre este repositório — unificação das versões
 
 Este repositório é **público** e o site está no ar pelo GitHub Pages (branch `main`, raiz, HTTPS):
 
 - **Site público:** https://metalsite.github.io/bikers-na-estrada-mc/
-- Serve como publicação oficial desta versão estática e guarda do código.
-- Onde falta informação real (diretoria além do presidente, WhatsApp, e-mail, datas de rolê, fotos), o site mostra **[EDITAR]** — nenhum endereço, telefone, CNPJ ou nome foi inventado.
+- **Esta página é a cópia estática fiel da versão do Muse** (a versão completa, com painel administrativo): mesmo visual (fundo #0a0908, laranja queimado, Oswald + Barlow), mesmo menu de 8 itens, mesmas seções na mesma ordem e mesmo conteúdo — incluindo Diretoria com Cadu (Diretor Social) e Russo (Fundador Honorário), Integrantes, Desafios & Irmandade, galeria com lightbox, agenda de rolês realizados e notícias.
+- **Sincronizar = republicar:** edições feitas no painel da versão do Muse **não** aparecem aqui sozinhas. Para atualizar esta cópia, é preciso gerar/publicar de novo o `index.html` (e as fotos em `assets/`, se mudarem) neste repositório.
+- Onde falta informação real (vice-presidente, diretor de disciplina, secretário, tesoureiro, WhatsApp, e-mail, sede, fundação, agenda futura), o site mostra **[EDITAR]** — nenhum endereço, telefone, CNPJ ou nome foi inventado.
 
 ## Arquivos
 
 | Arquivo | O que é |
 |---|---|
-| `index.html` | O site inteiro em um arquivo só (visual e comportamento dentro dele). É só abrir no navegador ou no celular. |
+| `index.html` | A página pública inteira (visual e comportamento dentro dele). |
+| `assets/hero.jpg` | Foto do topo (comboio ao entardecer). |
+| `assets/comboio.jpg` | Foto da seção O Clube e da galeria. |
+| `assets/serra.jpg` | Foto de serra/curva da galeria. |
+| `assets/role-grupo.jpg` | Foto de rolê em grupo da galeria. |
+| `dados-clube.json` | Base de dados estruturada do clube (identidade, diretoria, integrantes, rolês, fontes, lacunas [EDITAR]). |
+| `fontes-pesquisa.md` | Pesquisa cruzada com fontes (Instagram oficial + Caminhos de Motos). |
 | `README.md` | Este guia. |
 
-## Como editar (linguagem simples)
+## Como editar
 
-Abra o `index.html` em qualquer editor de texto. Dentro dele há comentários com **EDITAR** marcando cada lugar. Depois de salvar, abra o arquivo no navegador para conferir.
+**Jeito certo:** pelo **painel administrativo da versão do Muse** (login, sem mexer em código): textos, fotos, galeria, agenda, notícias, diretoria/integrantes, contatos e mensagens recebidas. Depois de editar lá, peça a **sincronização/republicação** desta cópia pública.
 
-### Trocar um texto
-Procure o texto na página (Ctrl+F) e escreva o novo por cima. Exemplo: a história do clube fica na seção **Sobre o Clube**; o lema fica no topo (hero) e no rodapé.
-
-### Trocar uma foto
-Hoje os espaços de foto são blocos desenhados (estrada/comboio), sem foto externa inventada. Para usar foto real:
-
-1. Coloque o arquivo da foto na mesma pasta do `index.html` (ex.: `comboio.jpg`).
-2. No bloco marcado `EDITAR FOTO` ou `EDITAR FOTOS DA GALERIA`, troque o bloco por:
-
-```html
-<figure class="gal-item">
-  <img src="comboio.jpg" alt="Comboio do clube na estrada">
-  <figcaption>Legenda da foto</figcaption>
-</figure>
-```
-
-### Cadastrar / trocar a data de um rolê
-Na seção **Agenda / Próximos Rolês**, cada rolê é um card. Troque `[EDITAR — data]`, destino, ponto de encontro e horário de saída. Para adicionar outro rolê, copie um card inteiro e cole abaixo, mudando os dados. Notícias e avisos funcionam do mesmo jeito, na seção **Notícias**.
-
-### Colocar o WhatsApp e o e-mail do clube
-No fim do `index.html`, no trecho marcado **EDITAR CONTATOS AQUI**, preencha:
-
-```js
-var EMAIL_DO_CLUBE = "email-do-clube@exemplo.com";
-var WHATSAPP_DO_CLUBE = "5521999999999"; // DDI + DDD + número, só dígitos
-```
-
-Com isso, o botão de WhatsApp e o formulário de contato / “Quero Rodar Junto” passam a funcionar de verdade. Enquanto estiverem vazios, o site mostra **[EDITAR]** e orienta o visitante a falar pelo Instagram.
-
-### Trocar nomes da diretoria
-Na seção **Diretoria**, troque cada `[EDITAR]` (Vice-Presidente, Diretor de Disciplina, Secretário e Tesoureiro) pelo nome/apelido real. O Presidente e Fundador **Deadpool** já está em destaque.
+**Direto no código (só se souber o que está fazendo):** abra o `index.html` em qualquer editor de texto, procure o trecho (Ctrl+F) e altere. Para trocar uma foto, substitua o arquivo em `assets/` mantendo o mesmo nome (`hero.jpg`, `comboio.jpg`, `serra.jpg`, `role-grupo.jpg`).
 
 ## Aviso importante: painel administrativo x GitHub
 
 A versão completa do site com **área administrativa (/admin)** — login, edição sem código, mensagens recebidas e backup — **não roda no GitHub Pages**, porque o GitHub Pages só hospeda página estática (sem servidor/banco de dados).
 
-- **Aqui neste repositório:** fica a versão estática (este `index.html`), publicada no endereço acima, sem /admin.
-- **Versão com /admin funcionando:** é a versão entregue separadamente, fora do GitHub. É nela que as edições pelo painel aparecem no site na hora; elas não atualizam este repositório sozinhas — para sincronizar, é preciso republicar o `index.html` aqui.
+- **Aqui neste repositório:** fica a cópia estática fiel, publicada no endereço acima, **sem /admin** e sem link de área administrativa.
+- **Formulários:** nesta cópia pública, “Quero Rodar Junto” e Contato abrem o Instagram @bikersnaestrada22 para envio pelo direct — nenhum dado fica guardado aqui. WhatsApp/e-mail seguem **[EDITAR]** até o clube confirmar.
+- **Versão com /admin funcionando:** é a versão do Muse, fora do GitHub. É nela que as edições pelo painel aparecem na hora; esta cópia é sincronizada por republicação.
 
 ---
 
