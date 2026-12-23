@@ -1,6 +1,6 @@
-# BIKERS NA ESTRADA M.C - RJ — site (exercício)
+# BIKERS NA ESTRADA M.C - RJ — site oficial
 
-Site de uma página do motoclube **BIKERS NA ESTRADA M.C - RJ** (Rio de Janeiro, Brasil).
+Site de uma página do motoclube **BIKERS NA ESTRADA M.C - RJ** (Rio de Janeiro, Brasil), publicado em https://metalsite.github.io/bikers-na-estrada-mc/
 
 - **Lema:** “Um bom motociclista se faz na estrada”
 - **Frase:** “Não importa a cilindrada, o importante é andar de moto e ser feliz”
@@ -10,10 +10,10 @@ Site de uma página do motoclube **BIKERS NA ESTRADA M.C - RJ** (Rio de Janeiro,
 
 ## Sobre este repositório
 
-Este repositório é um **exercício** e deve ficar **privado, sem link público**:
+Este repositório é **público** e o site está no ar pelo GitHub Pages (branch `main`, raiz, HTTPS):
 
-- **Não ativar o GitHub Pages** — não é para gerar endereço público do site.
-- Serve como guarda/backup do código e treino de edição.
+- **Site público:** https://metalsite.github.io/bikers-na-estrada-mc/
+- Serve como publicação oficial desta versão estática e guarda do código.
 - Onde falta informação real (diretoria além do presidente, WhatsApp, e-mail, datas de rolê, fotos), o site mostra **[EDITAR]** — nenhum endereço, telefone, CNPJ ou nome foi inventado.
 
 ## Arquivos
@@ -63,10 +63,8 @@ Na seção **Diretoria**, troque cada `[EDITAR]` (Vice-Presidente, Diretor de Di
 
 A versão completa do site com **área administrativa (/admin)** — login, edição sem código, mensagens recebidas e backup — **não roda no GitHub Pages**, porque o GitHub Pages só hospeda página estática (sem servidor/banco de dados).
 
-- **Aqui neste repositório:** fica a versão estática (este `index.html`), como exercício/backup privado, sem link.
-- **Versão com /admin funcionando:** é a versão entregue separadamente, fora do GitHub. É nela que as edições pelo painel aparecem no site na hora.
-
-Se um dia o clube quiser publicar de verdade, o caminho é: decidir a conta/repositório, preencher os campos [EDITAR] com dados reais e fotos do clube, e só então ativar a publicação — ou hospedar a versão com painel em um serviço que rode servidor.
+- **Aqui neste repositório:** fica a versão estática (este `index.html`), publicada no endereço acima, sem /admin.
+- **Versão com /admin funcionando:** é a versão entregue separadamente, fora do GitHub. É nela que as edições pelo painel aparecem no site na hora; elas não atualizam este repositório sozinhas — para sincronizar, é preciso republicar o `index.html` aqui.
 
 ---
 
