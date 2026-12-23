@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- SEO: EDITE título, descrição e palavras-chave aqui se quiser -->
+<title>BIKERS NA ESTRADA M.C - RJ | Motoclube no Rio de Janeiro</title>
+<meta name="description" content="BIKERS NA ESTRADA M.C - RJ: motoclube do Rio de Janeiro. Um bom motociclista se faz na estrada. Respeito, Igualdade, Honra e Irmandade. Instagram @bikersnaestrada22.">
+<meta name="keywords" content="motoclube, moto clube, motoclube Rio de Janeiro, motociclistas RJ, Bikers na Estrada, rolê de moto, comboio de motos, Rio de Janeiro">
+<meta name="author" content="BIKERS NA ESTRADA M.C - RJ">
+<meta property="og:title" content="BIKERS NA ESTRADA M.C - RJ">
+<meta property="og:description" content="Um bom motociclista se faz na estrada. Motoclube do Rio de Janeiro — Respeito, Igualdade, Honra e Irmandade.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   BIKERS NA ESTRADA M.C - RJ — folha de estilos
+   EDITAR CORES: troque os valores abaixo (:root)
+   ============================================================ */
+:root{
+  --preto:#0a0a0a; --grafite:#141414; --grafite2:#1c1c1c; --linha:#2c2c2c;
+  --branco:#f5f2ec; --cinza:#b8b3aa; --laranja:#d96a1e; --laranja-queimado:#b34e0e;
+  --laranja-claro:#f08a3c; --raio:14px; --header:72px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--preto);color:var(--branco);font-family:'Inter',system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+section{scroll-margin-top:calc(var(--header) + 8px);padding:84px 20px}
+.wrap{max-width:1160px;margin:0 auto}
+h1,h2,h3,.cond{font-family:'Oswald','Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.08}
+h2{font-size:clamp(2rem,6vw,3.2rem);font-weight:700}
+h2 .destaque{color:var(--laranja)}
+.kicker{font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.35em;text-transform:uppercase;color:var(--laranja);font-size:.95rem;margin-bottom:10px}
+.lead{color:var(--cinza);max-width:720px;margin-top:14px;font-size:1.05rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 30px;border-radius:999px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.15rem;letter-spacing:.08em;text-transform:uppercase;border:2px solid var(--laranja);cursor:pointer;transition:transform .15s,background .15s,color .15s;text-align:center}
+.btn:active{transform:scale(.97)}
+.btn-laranja{background:var(--laranja);color:#140a02}
+.btn-laranja:hover{background:var(--laranja-claro)}
+.btn-vazado{background:transparent;color:var(--branco)}
+.btn-vazado:hover{background:rgba(217,106,30,.15)}
+/* animação leve ao rolar */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visivel{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ---------- HEADER ---------- */
+header{position:fixed;inset:0 0 auto 0;height:var(--header);z-index:100;background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-bottom:2px solid var(--laranja-queimado)}
+.header-in{max-width:1240px;margin:0 auto;height:100%;padding:0 16px;display:flex;align-items:center;gap:14px}
+.logo{display:flex;align-items:center;gap:12px;min-width:0}
+.logo svg{width:54px;height:54px;flex:0 0 auto}
+.logo-txt{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;line-height:1.05;font-size:1.02rem;white-space:nowrap}
+.logo-txt small{display:block;color:var(--laranja);font-family:'Barlow Condensed',sans-serif;letter-spacing:.3em;font-size:.78rem}
+nav.desktop{display:none;margin-left:auto;gap:26px;font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:1.05rem}
+nav.desktop a:hover{color:var(--laranja-claro)}
+.btn-insta{margin-left:auto;min-height:48px;padding:10px 20px;font-size:1rem}
+.menu-btn{margin-left:8px;width:52px;height:52px;border:2px solid var(--linha);border-radius:12px;background:var(--grafite);color:var(--branco);font-size:1.5rem;cursor:pointer;flex:0 0 auto}
+nav.mobile{display:none;position:fixed;top:var(--header);left:0;right:0;z-index:99;background:#0d0d0d;border-bottom:2px solid var(--laranja-queimado);padding:10px 16px 20px}
+nav.mobile.aberto{display:block}
+nav.mobile a{display:flex;align-items:center;min-height:56px;padding:8px 10px;border-bottom:1px solid var(--linha);font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:1.25rem}
+@media(min-width:980px){nav.desktop{display:flex}.btn-insta{margin-left:26px}.menu-btn,nav.mobile{display:none!important}}
+
+/* ---------- HERO ---------- */
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:calc(var(--header) + 40px) 20px 70px;position:relative;overflow:hidden;
+  background:
+   radial-gradient(ellipse 90% 55% at 50% 108%,rgba(217,106,30,.34),transparent 60%),
+   linear-gradient(180deg,rgba(10,10,10,.55),rgba(10,10,10,.35) 45%,var(--preto) 96%),
+   linear-gradient(180deg,#1a1512 0%,#241a12 42%,#120d0a 70%,#0a0a0a 100%)}
+/* estrada em perspectiva (desenho CSS — EDITAR FOTO: troque o fundo .hero por uma foto real do comboio) */
+.hero::before{content:"";position:absolute;left:50%;bottom:-4%;width:min(760px,130vw);height:52%;transform:translateX(-50%) perspective(320px) rotateX(58deg);transform-origin:bottom;
+  background:
+   repeating-linear-gradient(180deg,transparent 0 34px,rgba(245,242,236,.85) 34px 62px),
+   linear-gradient(90deg,transparent 0 6%,rgba(217,106,30,.9) 6% 7.5%,#171717 7.5% 92.5%,rgba(217,106,30,.9) 92.5% 94%,transparent 94%);
+  background-size:14px 100%,100% 100%;background-position:center,center;background-repeat:no-repeat;opacity:.8}
+.hero-in{position:relative;z-index:2;max-width:900px}
+.hero .brasao{width:min(210px,52vw);height:auto;margin:0 auto 22px;filter:drop-shadow(0 14px 34px rgba(0,0,0,.75))}
+.hero h1{font-size:clamp(2.9rem,11vw,6.4rem);font-weight:700;text-shadow:0 6px 30px rgba(0,0,0,.8)}
+.hero h1 .mc{color:var(--laranja)}
+.hero .local{font-family:'Barlow Condensed',sans-serif;letter-spacing:.5em;text-transform:uppercase;color:var(--cinza);font-weight:600;margin-top:10px}
+.hero .lema{font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.5rem,5.4vw,2.3rem);font-weight:600;text-transform:uppercase;margin-top:22px}
+.hero .lema::before,.hero .lema::after{content:" — ";color:var(--laranja)}
+.hero .frase{color:var(--cinza);font-style:italic;margin-top:10px;font-size:1.05rem}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:34px}
+.hero-btns .btn{min-width:min(280px,100%)}
+
+/* ---------- SEÇÕES / CARDS ---------- */
+.alt{background:var(--grafite);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.grid{display:grid;gap:18px;margin-top:40px}
+@media(min-width:720px){.grid-2{grid-template-columns:repeat(2,1fr)}.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.grid-3{grid-template-columns:repeat(3,1fr)}.grid-4{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--grafite2);border:1px solid var(--linha);border-top:4px solid var(--laranja-queimado);border-radius:var(--raio);padding:28px 24px}
+.card h3{font-size:1.55rem;margin-bottom:10px}
+.card p{color:var(--cinza)}
+.card .num{font-family:'Oswald',sans-serif;font-size:2.6rem;font-weight:700;color:transparent;-webkit-text-stroke:2px var(--laranja);line-height:1;margin-bottom:14px}
+.sobre-grid{display:grid;gap:34px;margin-top:8px}
+@media(min-width:900px){.sobre-grid{grid-template-columns:1.05fr .95fr;align-items:center}}
+.sobre-txt p{color:var(--cinza);margin-top:16px}
+.sobre-txt strong{color:var(--branco)}
+/* EDITAR FOTO: substitua .foto-css por <img src="foto-do-comboio.jpg" alt="Comboio do clube"> */
+.foto-css{border-radius:var(--raio);border:1px solid var(--linha);min-height:340px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:22px;
+  background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.85)),radial-gradient(ellipse 80% 50% at 50% 100%,rgba(217,106,30,.4),transparent 65%),linear-gradient(160deg,#2a1e14,#141414 60%,#0d0d0d)}
+.foto-css::before{content:"";position:absolute;left:50%;bottom:0;width:120%;height:62%;transform:translateX(-50%) perspective(260px) rotateX(56deg);transform-origin:bottom;
+  background:repeating-linear-gradient(180deg,transparent 0 26px,rgba(245,242,236,.8) 26px 48px),linear-gradient(90deg,transparent 8%,#1b1b1b 8% 92%,transparent 92%);
+  background-size:12px 100%,100% 100%;background-position:center;background-repeat:no-repeat}
+.foto-css figcaption{position:relative;z-index:2;font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:1.05rem}
+.foto-css figcaption span{color:var(--laranja-claro)}
+
+/* diretoria */
+.presidente{border:2px solid var(--laranja);background:linear-gradient(160deg,#241407,var(--grafite2) 55%);text-align:center;padding:40px 26px;border-radius:var(--raio);margin-top:40px}
+.presidente svg{width:120px;height:120px;margin:0 auto 18px}
+.cargo{font-family:'Barlow Condensed',sans-serif;letter-spacing:.35em;text-transform:uppercase;color:var(--laranja);font-weight:700}
+.presidente h3{font-size:clamp(2.2rem,7vw,3.4rem);margin:6px 0 10px}
+.presidente p{color:var(--cinza);max-width:640px;margin:0 auto}
+.membro{text-align:center}
+.membro .avatar{width:92px;height:92px;margin:0 auto 16px;border-radius:50%;border:2px dashed var(--laranja-queimado);display:flex;align-items:center;justify-content:center;font-size:2rem;background:#101010}
+.membro .nome{font-family:'Oswald',sans-serif;font-size:1.35rem;text-transform:uppercase;margin-top:4px}
+.editar{color:var(--laranja-claro);font-weight:700}
+
+/* galeria */
+.galeria{display:grid;gap:14px;margin-top:40px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:900px){.galeria{grid-template-columns:repeat(3,1fr)}}
+.gal-item{border-radius:var(--raio);border:1px solid var(--linha);min-height:210px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:18px}
+.gal-item figcaption{position:relative;z-index:2;font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.1em}
+.gal-item figcaption small{display:block;color:var(--cinza);text-transform:none;letter-spacing:0;font-family:'Inter',sans-serif}
+.g1{background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.88)),radial-gradient(ellipse 90% 60% at 50% 105%,rgba(217,106,30,.55),transparent 65%),linear-gradient(170deg,#33200f,#141414 70%)}
+.g2{background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.88)),linear-gradient(120deg,#1e1e1e,#3a2410 55%,#101010)}
+.g3{background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.88)),radial-gradient(circle at 78% 22%,rgba(240,138,60,.5),transparent 42%),linear-gradient(200deg,#262626,#120d0a 75%)}
+.g4{background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.88)),repeating-linear-gradient(115deg,#191919 0 26px,#211710 26px 52px)}
+.g5{background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.88)),radial-gradient(ellipse 70% 55% at 20% 100%,rgba(217,106,30,.45),transparent 65%),linear-gradient(150deg,#202020,#0e0e0e 70%)}
+.g6{background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.88)),linear-gradient(90deg,#141414,#2e1c0d 50%,#141414)}
+@media(min-width:900px){.gal-item.grande{grid-column:span 2;min-height:280px}}
+
+/* agenda / notícias */
+.ride{display:flex;flex-direction:column;gap:8px}
+.ride .data{font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--laranja-claro)}
+.ride ul{list-style:none;color:var(--cinza);margin-top:6px}
+.ride li{padding:5px 0;border-top:1px dashed var(--linha)}
+.ride li b{color:var(--branco)}
+.aviso{border-left:5px solid var(--laranja)}
+
+/* etapas / regras */
+.etapa{position:relative;padding-left:8px}
+.regras{list-style:none;margin-top:36px;display:grid;gap:14px}
+@media(min-width:820px){.regras{grid-template-columns:1fr 1fr}}
+.regras li{background:var(--grafite2);border:1px solid var(--linha);border-radius:var(--raio);padding:20px 22px;color:var(--cinza)}
+.regras b{color:var(--branco);font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:1.15rem;display:block;margin-bottom:4px}
+.alerta{margin-top:30px;border:2px solid var(--laranja-queimado);border-radius:var(--raio);padding:24px;background:rgba(217,106,30,.08);font-size:1.08rem}
+.alerta strong{color:var(--laranja-claro)}
+
+/* contato */
+.contato-grid{display:grid;gap:30px;margin-top:40px}
+@media(min-width:900px){.contato-grid{grid-template-columns:1.05fr .95fr}}
+form{display:grid;gap:16px}
+label{font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:1.05rem;display:grid;gap:8px}
+input,textarea,select{min-height:56px;padding:14px 16px;border-radius:12px;border:1px solid var(--linha);background:#101010;color:var(--branco);font:inherit;width:100%}
+textarea{min-height:140px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--laranja);border-color:transparent}
+.contato-btns{display:grid;gap:14px;align-content:start}
+.contato-btns .btn{width:100%}
+.info-box{background:var(--grafite2);border:1px solid var(--linha);border-radius:var(--raio);padding:24px;color:var(--cinza)}
+.info-box b{color:var(--branco)}
+
+/* rodapé */
+footer{border-top:2px solid var(--laranja-queimado);padding:56px 20px 40px;text-align:center;background:#080808}
+footer svg{width:110px;height:110px;margin:0 auto 18px}
+footer .lema{font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;font-size:1.3rem;letter-spacing:.06em}
+footer .frase{color:var(--cinza);font-style:italic;margin-top:6px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:center;margin:26px 0;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:600;letter-spacing:.08em}
+footer nav a{min-height:44px;display:inline-flex;align-items:center}
+footer nav a:hover{color:var(--laranja-claro)}
+.direitos{color:#7d786f;font-size:.9rem;border-top:1px solid var(--linha);padding-top:22px;max-width:900px;margin:0 auto}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     BRASÃO DO CLUBE (SVG) — reutilizado no header, hero, diretoria e rodapé
+     EDITAR BRASÃO: substitua este <symbol> pelo desenho oficial,
+     mantendo o id="brasao" para o site inteiro atualizar de uma vez.
+     ============================================================ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="brasao" viewBox="0 0 300 300">
+      <!-- escudo / patch -->
+      <path d="M150 8 L262 34 V150 C262 224 214 268 150 292 C86 268 38 224 38 150 V34 Z" fill="#101010" stroke="#d96a1e" stroke-width="6"/>
+      <path d="M150 22 L248 44 V150 C248 214 206 252 150 274 C94 252 52 214 52 150 V44 Z" fill="none" stroke="#f5f2ec" stroke-width="2.5"/>
+      <!-- faixa superior: BIKERS -->
+      <path d="M52 44 L248 44 L248 92 C190 76 110 76 52 92 Z" fill="#b34e0e"/>
+      <text x="150" y="82" text-anchor="middle" font-family="Oswald,Arial Black,sans-serif" font-weight="700" font-size="40" letter-spacing="6" fill="#f5f2ec">BIKERS</text>
+      <!-- laterais: RJ / MC -->
+      <rect x="56" y="118" width="42" height="46" rx="6" fill="#f5f2ec"/>
+      <text x="77" y="151" text-anchor="middle" font-family="Oswald,Arial Black,sans-serif" font-weight="700" font-size="26" fill="#101010">RJ</text>
+      <rect x="202" y="118" width="42" height="46" rx="6" fill="#f5f2ec"/>
+      <text x="223" y="151" text-anchor="middle" font-family="Oswald,Arial Black,sans-serif" font-weight="700" font-size="26" fill="#101010">MC</text>
+      <!-- motociclista de capacete fazendo curva em moto custom (silhueta) -->
+      <g transform="rotate(-14 150 170)" fill="#f5f2ec">
+        <circle cx="104" cy="196" r="24" fill="none" stroke="#f5f2ec" stroke-width="9"/>
+        <circle cx="202" cy="196" r="24" fill="none" stroke="#f5f2ec" stroke-width="9"/>
+        <path d="M104 196 L140 156 L176 156 L202 196 L186 196 L168 168 L146 168 L122 196 Z"/>
+        <path d="M128 150 Q150 132 182 140 L196 128 L206 138 L186 154 Q152 146 134 160 Z" fill="#d96a1e"/>
+        <!-- piloto inclinado -->
+        <circle cx="158" cy="104" r="17"/>
+        <path d="M141 104 a17 17 0 0 1 34 0 Z" fill="#d96a1e"/>
+        <path d="M146 118 Q128 138 132 158 L150 162 Q150 142 164 128 L188 136 L194 122 L166 110 Q154 108 146 118 Z"/>
+        <path d="M140 156 L118 184 L132 192 L152 168 Z"/>
+      </g>
+      <!-- faixa inferior: NA ESTRADA -->
+      <path d="M64 216 C110 234 190 234 236 216 L230 252 C182 268 118 268 70 252 Z" fill="#b34e0e"/>
+      <text x="150" y="248" text-anchor="middle" font-family="Oswald,Arial Black,sans-serif" font-weight="700" font-size="27" letter-spacing="3" fill="#f5f2ec">NA ESTRADA</text>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ================= 1. HEADER FIXO ================= -->
+<header>
+  <div class="header-in">
+    <a class="logo" href="#inicio" aria-label="BIKERS NA ESTRADA M.C - RJ — início">
+      <svg role="img" aria-label="Brasão do clube"><use href="#brasao"/></svg>
+      <span class="logo-txt">Bikers na Estrada<small>M.C — RJ</small></span>
+    </a>
+    <nav class="desktop" aria-label="Menu principal">
+      <a href="#sobre">O Clube</a>
+      <a href="#pilares">Pilares</a>
+      <a href="#diretoria">Diretoria</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#como-entrar">Como Entrar</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <!-- EDITAR INSTAGRAM: troque o @ no link abaixo se o perfil mudar -->
+    <a class="btn btn-laranja btn-insta" href="https://www.instagram.com/bikersnaestrada22" target="_blank" rel="noopener">Instagram</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuMobile">☰</button>
+  </div>
+</header>
+<nav class="mobile" id="menuMobile" aria-label="Menu do celular">
+  <a href="#sobre">O Clube</a>
+  <a href="#pilares">Os 4 Pilares</a>
+  <a href="#diretoria">Diretoria</a>
+  <a href="#galeria">Galeria</a>
+  <a href="#agenda">Agenda / Rolês</a>
+  <a href="#noticias">Notícias</a>
+  <a href="#como-entrar">Como Entrar</a>
+  <a href="#regras">Regras de Comboio</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<main>
+<!-- ================= 2. HERO TELA CHEIA ================= -->
+<!-- EDITAR TEXTOS DO HERO: nome, lema e frase logo abaixo -->
+<section class="hero" id="inicio">
+  <div class="hero-in">
+    <svg class="brasao" role="img" aria-label="Brasão BIKERS NA ESTRADA M.C - RJ"><use href="#brasao"/></svg>
+    <h1>Bikers na Estrada <span class="mc">M.C</span></h1>
+    <p class="local">Rio de Janeiro · Brasil</p>
+    <p class="lema">Um bom motociclista se faz na estrada</p>
+    <p class="frase">“Não importa a cilindrada, o importante é andar de moto e ser feliz.”</p>
+    <div class="hero-btns">
+      <a class="btn btn-laranja" href="#sobre">Conheça o Clube</a>
+      <a class="btn btn-vazado" href="#contato">Quero Rodar Junto</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. SOBRE O CLUBE ================= -->
+<section id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="sobre-txt reveal">
+      <p class="kicker">Sobre o clube</p>
+      <h2>Nascidos para <span class="destaque">rodar</span></h2>
+      <!-- EDITAR TEXTO: história e proposta do clube -->
+      <p>O <strong>BIKERS NA ESTRADA M.C</strong> é um motoclube do <strong>Rio de Janeiro</strong> formado por gente que vive a estrada de verdade: comboio organizado, respeito entre irmãos e a certeza de que <strong>um bom motociclista se faz na estrada</strong> — quilômetro a quilômetro, rolê a rolê.</p>
+      <p>Aqui não importa a cilindrada, a marca nem o ano da moto. <strong>O importante é andar de moto e ser feliz</strong>, com responsabilidade, conduta e irmandade dentro e fora do colete.</p>
+      <p>História completa do clube: <span class="editar">[EDITAR — ano de fundação, como o clube nasceu e marcos importantes]</span></p>
+      <p style="margin-top:26px"><a class="btn btn-vazado" href="#como-entrar">Como fazer parte</a></p>
+    </div>
+    <!-- EDITAR FOTO: troque este bloco pela foto real do comboio -->
+    <figure class="foto-css reveal">
+      <figcaption>Comboio na estrada <span>[EDITAR — foto do clube]</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= 4. OS 4 PILARES ================= -->
+<section id="pilares" class="alt">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker">Valores</p>
+      <h2>Os 4 Pilares do <span class="destaque">Motociclismo</span></h2>
+      <p class="lead">É sobre isso que o colete se sustenta. Sem esses quatro pilares, não há clube — há só um grupo de motos.</p>
+    </div>
+    <div class="grid grid-4">
+      <article class="card reveal"><div class="num">01</div><h3>Respeito</h3><p>Respeito ao irmão, ao clube, aos outros motoclubes, ao trânsito e a quem divide a estrada com a gente. Quem não respeita, não roda junto.</p></article>
+      <article class="card reveal"><div class="num">02</div><h3>Igualdade</h3><p>Não importa a cilindrada, a profissão ou o bolso: na estrada, todo irmão vale o mesmo. O que conta é a conduta e a presença.</p></article>
+      <article class="card reveal"><div class="num">03</div><h3>Honra</h3><p>Palavra dada é palavra cumprida. O brasão nas costas carrega o nome de todos — cada atitude de um membro fala pelo clube inteiro.</p></article>
+      <article class="card reveal"><div class="num">04</div><h3>Irmandade</h3><p>Ninguém fica para trás. Moto quebrou, irmão parou junto. Problema na estrada ou fora dela, a família Bikers na Estrada aparece.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. DIRETORIA ================= -->
+<section id="diretoria">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker">Diretoria</p>
+      <h2>Quem comanda o <span class="destaque">comboio</span></h2>
+    </div>
+    <!-- EDITAR: foto e texto do Presidente -->
+    <article class="presidente reveal">
+      <svg role="img" aria-label="Brasão do clube"><use href="#brasao"/></svg>
+      <p class="cargo">Presidente e Fundador</p>
+      <h3>Deadpool</h3>
+      <p>Fundador e presidente do BIKERS NA ESTRADA M.C - RJ. <span class="editar">[EDITAR — texto curto sobre o presidente e foto oficial]</span></p>
+    </article>
+    <div class="grid grid-4">
+      <!-- EDITAR DIRETORIA: troque [EDITAR] pelo nome/apelido e a foto de cada cargo -->
+      <article class="card membro reveal"><div class="avatar" aria-hidden="true">🏍️</div><p class="cargo">Vice-Presidente</p><p class="nome editar">[EDITAR]</p></article>
+      <article class="card membro reveal"><div class="avatar" aria-hidden="true">🏍️</div><p class="cargo">Diretor de Disciplina</p><p class="nome editar">[EDITAR]</p></article>
+      <article class="card membro reveal"><div class="avatar" aria-hidden="true">🏍️</div><p class="cargo">Secretário</p><p class="nome editar">[EDITAR]</p></article>
+      <article class="card membro reveal"><div class="avatar" aria-hidden="true">🏍️</div><p class="cargo">Tesoureiro</p><p class="nome editar">[EDITAR]</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 6. GALERIA ================= -->
+<section id="galeria" class="alt">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker">Galeria</p>
+      <h2>Rolês, reuniões e <span class="destaque">encontros</span></h2>
+      <p class="lead">Os blocos abaixo são espaços reservados. <span class="editar">[EDITAR — substituir pelas fotos reais do clube]</span></p>
+    </div>
+    <!-- EDITAR FOTOS DA GALERIA: troque cada <figure> por
+         <figure class="gal-item"><img src="foto.jpg" alt="Descrição"><figcaption>Legenda</figcaption></figure> -->
+    <div class="galeria">
+      <figure class="gal-item g1 grande reveal"><figcaption>Comboio na estrada<small>[EDITAR — foto e legenda]</small></figcaption></figure>
+      <figure class="gal-item g2 reveal"><figcaption>Coletes do clube<small>[EDITAR — foto e legenda]</small></figcaption></figure>
+      <figure class="gal-item g3 reveal"><figcaption>Pôr do sol no rolê<small>[EDITAR — foto e legenda]</small></figcaption></figure>
+      <figure class="gal-item g4 reveal"><figcaption>Reunião do clube<small>[EDITAR — foto e legenda]</small></figcaption></figure>
+      <figure class="gal-item g5 reveal"><figcaption>Parada na estrada<small>[EDITAR — foto e legenda]</small></figcaption></figure>
+      <figure class="gal-item g6 reveal"><figcaption>Encontro de motoclubes<small>[EDITAR — foto e legenda]</small></figcaption></figure>
+    </div>
+    <p style="margin-top:30px" class="reveal"><a class="btn btn-laranja" href="https://www.instagram.com/bikersnaestrada22" target="_blank" rel="noopener">Ver fotos no @bikersnaestrada22</a></p>
+  </div>
+</section>
+
+<!-- ================= 7. AGENDA / PRÓXIMOS ROLÊS ================= -->
+<section id="agenda">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker">Agenda</p>
+      <h2>Próximos <span class="destaque">rolês</span></h2>
+      <p class="lead">Confira data, destino e ponto de encontro. Chegue com tanque cheio, moto revisada e documento em dia.</p>
+    </div>
+    <!-- EDITAR AGENDA: copie um card inteiro para adicionar um rolê;
+         troque data, destino, ponto de encontro e horário de saída -->
+    <div class="grid grid-3">
+      <article class="card ride reveal">
+        <p class="data">[EDITAR — data]</p>
+        <h3>[EDITAR — destino do rolê]</h3>
+        <ul>
+          <li><b>Ponto de encontro:</b> <span class="editar">[EDITAR]</span></li>
+          <li><b>Horário de saída:</b> <span class="editar">[EDITAR]</span></li>
+          <li><b>Observações:</b> <span class="editar">[EDITAR]</span></li>
+        </ul>
+      </article>
+      <article class="card ride reveal">
+        <p class="data">[EDITAR — data]</p>
+        <h3>[EDITAR — destino do rolê]</h3>
+        <ul>
+          <li><b>Ponto de encontro:</b> <span class="editar">[EDITAR]</span></li>
+          <li><b>Horário de saída:</b> <span class="editar">[EDITAR]</span></li>
+          <li><b>Observações:</b> <span class="editar">[EDITAR]</span></li>
+        </ul>
+      </article>
+      <article class="card ride reveal">
+        <p class="data">[EDITAR — data]</p>
+        <h3>[EDITAR — destino do rolê]</h3>
+        <ul>
+          <li><b>Ponto de encontro:</b> <span class="editar">[EDITAR]</span></li>
+          <li><b>Horário de saída:</b> <span class="editar">[EDITAR]</span></li>
+          <li><b>Observações:</b> <span class="editar">[EDITAR]</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 8. NOTÍCIAS E AVISOS ================= -->
+<section id="noticias" class="alt">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker">Notícias e avisos</p>
+      <h2>Do clube para a <span class="destaque">estrada</span></h2>
+    </div>
+    <!-- EDITAR NOTÍCIAS: copie um card para publicar um aviso novo -->
+    <div class="grid grid-2">
+      <article class="card aviso reveal">
+        <p class="data" style="font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--laranja-claro)">[EDITAR — data]</p>
+        <h3 style="margin-top:6px">[EDITAR — título do aviso]</h3>
+        <p><span class="editar">[EDITAR — texto da notícia ou aviso do clube]</span></p>
+      </article>
+      <article class="card aviso reveal">
+        <p class="data" style="font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--laranja-claro)">[EDITAR — data]</p>
+        <h3 style="margin-top:6px">[EDITAR — título do aviso]</h3>
+        <p><span class="editar">[EDITAR — texto da notícia ou aviso do clube]</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 9. COMO ENTRAR ================= -->
+<section id="como-entrar">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker">Como entrar</p>
+      <h2>O colete se <span class="destaque">conquista</span></h2>
+      <p class="lead">Entrar para o BIKERS NA ESTRADA M.C é um caminho, não uma compra. São quatro etapas:</p>
+    </div>
+    <div class="grid grid-4">
+      <article class="card etapa reveal"><div class="num">1</div><h3>Conhecer o clube</h3><p>Apareça nos encontros, converse com os membros, entenda os pilares e o jeito do clube. Sem pressa e sem compromisso.</p></article>
+      <article class="card etapa reveal"><div class="num">2</div><h3>Rodar junto</h3><p>Participe dos rolês como convidado, respeitando as regras de comboio e a hierarquia da estrada. É rodando que a gente se conhece.</p></article>
+      <article class="card etapa reveal"><div class="num">3</div><h3>Prospect / avaliação</h3><p>Quem é aprovado entra em período de avaliação (prospect): presença, conduta, compromisso e irmandade são observados pela diretoria e pelos membros.</p></article>
+      <article class="card etapa reveal"><div class="num">4</div><h3>Escudamento</h3><p>Com a aprovação do clube, vem o escudamento: o brasão completo nas costas e o compromisso de honrar os 4 pilares todos os dias.</p></article>
+    </div>
+    <div class="alerta reveal">
+      <strong>Deixando claro:</strong> não é só comprar o colete. Colete sem história, sem presença e sem conduta não significa nada aqui. O brasão se conquista na estrada, com respeito, igualdade, honra e irmandade.
+    </div>
+    <p style="margin-top:30px" class="reveal"><a class="btn btn-laranja" href="#contato">Quero Rodar Junto</a></p>
+  </div>
+</section>
+
+<!-- ================= 10. REGRAS DE COMBOIO ================= -->
+<section id="regras" class="alt">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker">Conduta na estrada</p>
+      <h2>Regras de <span class="destaque">comboio</span></h2>
+      <p class="lead">Comboio organizado é comboio seguro. Quem roda com o clube segue estas regras:</p>
+    </div>
+    <!-- EDITAR REGRAS: ajuste a lista conforme o regimento do clube -->
+    <ul class="regras">
+      <li class="reveal"><b>Hierarquia na estrada</b>Presidente e capitão de estrada vão à frente e comandam o comboio. Ninguém ultrapassa o líder sem autorização.</li>
+      <li class="reveal"><b>Formação escalonada</b>Rodar em zigue-zague (um à esquerda, outro à direita), mantendo distância segura da moto da frente.</li>
+      <li class="reveal"><b>Sinais do comboio</b>Aprenda e repita os sinais de mão: buraco, óleo, parada, abastecimento e perigo na pista.</li>
+      <li class="reveal"><b>Moto pronta</b>Tanque cheio, pneus calibrados, freios e luzes revisados e documentação em dia antes de sair.</li>
+      <li class="reveal"><b>Equipamento</b>Capacete sempre. Luva, jaqueta e calçado fechado são o mínimo para rodar com o clube.</li>
+      <li class="reveal"><b>Zero álcool no rolê</b>Quem vai pilotar não bebe. Comemoração só depois que a moto estiver estacionada e o dia encerrado.</li>
+      <li class="reveal"><b>Ninguém fica para trás</b>Se uma moto parar, o comboio para junto em local seguro. Irmão não se abandona na estrada.</li>
+      <li class="reveal"><b>Respeito no trânsito</b>Sem racha, sem manobra perigosa e sem desrespeitar outros motoristas, pedestres ou motoclubes.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= 11. CONTATO ================= -->
+<section id="contato">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker">Contato</p>
+      <h2>Fala com o <span class="destaque">clube</span></h2>
+      <p class="lead">Quer rodar junto, convidar o clube para um encontro ou tirar uma dúvida? Chama a gente.</p>
+    </div>
+    <div class="contato-grid">
+      <!-- EDITAR FORMULÁRIO: defina o e-mail no script no fim da página (EMAIL_DO_CLUBE).
+           Enquanto estiver [EDITAR], o envio orienta a falar pelo Instagram. -->
+      <form id="formContato" class="reveal">
+        <label>Seu nome
+          <input type="text" name="nome" required autocomplete="name" placeholder="Como podemos te chamar?">
+        </label>
+        <label>Assunto
+          <select name="assunto">
+            <option>Quero Rodar Junto</option>
+            <option>Quero conhecer o clube</option>
+            <option>Convite para encontro / evento</option>
+            <option>Outro assunto</option>
+          </select>
+        </label>
+        <label>Seu contato (WhatsApp ou Instagram)
+          <input type="text" name="contato" required placeholder="@seuinstagram ou seu número">
+        </label>
+        <label>Mensagem
+          <textarea name="mensagem" required placeholder="Conta pra gente: qual sua moto, de onde você é e o que procura..."></textarea>
+        </label>
+        <button class="btn btn-laranja" type="submit">Enviar mensagem</button>
+        <p id="formAviso" role="status" style="color:var(--cinza)"></p>
+      </form>
+      <div class="contato-btns reveal">
+        <a class="btn btn-laranja" href="https://www.instagram.com/bikersnaestrada22" target="_blank" rel="noopener">Instagram @bikersnaestrada22</a>
+        <!-- EDITAR WHATSAPP: troque o href="#" por https://wa.me/55DDDNUMERO
+             (exemplo de formato: https://wa.me/5521999999999) e remova o aviso no script -->
+        <a class="btn btn-vazado" id="btnWhats" href="#" rel="noopener">WhatsApp [EDITAR]</a>
+        <div class="info-box">
+          <p><b>Clube:</b> BIKERS NA ESTRADA M.C</p>
+          <p><b>Cidade / sede:</b> Rio de Janeiro, Brasil <span class="editar">[EDITAR — bairro/sede, se quiser divulgar]</span></p>
+          <p><b>E-mail:</b> <span class="editar">[EDITAR]</span></p>
+          <p><b>Instagram:</b> <a href="https://www.instagram.com/bikersnaestrada22" target="_blank" rel="noopener" style="color:var(--laranja-claro)">@bikersnaestrada22</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= 12. RODAPÉ ================= -->
+<footer>
+  <svg role="img" aria-label="Brasão BIKERS NA ESTRADA M.C - RJ"><use href="#brasao"/></svg>
+  <p class="lema">Um bom motociclista se faz na estrada</p>
+  <p class="frase">Não importa a cilindrada, o importante é andar de moto e ser feliz.</p>
+  <nav aria-label="Menu do rodapé">
+    <a href="#sobre">O Clube</a>
+    <a href="#pilares">Pilares</a>
+    <a href="#diretoria">Diretoria</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#agenda">Agenda</a>
+    <a href="#como-entrar">Como Entrar</a>
+    <a href="#contato">Contato</a>
+    <a href="https://www.instagram.com/bikersnaestrada22" target="_blank" rel="noopener">Instagram</a>
+  </nav>
+  <p class="direitos">© <span id="ano">2026</span> BIKERS NA ESTRADA M.C - RJ · Rio de Janeiro, Brasil · Todos os direitos reservados.<br>Respeito · Igualdade · Honra · Irmandade</p>
+</footer>
+
+<script>
+/* ============================================================
+   EDITAR CONTATOS AQUI:
+   - EMAIL_DO_CLUBE: e-mail que recebe o formulário (ex.: "clube@email.com")
+   - WHATSAPP_DO_CLUBE: número com DDI+DDD, só dígitos (ex.: "5521999999999")
+   Enquanto estiverem vazios, o site mostra [EDITAR] e orienta pelo Instagram.
+   ============================================================ */
+var EMAIL_DO_CLUBE = "";      /* [EDITAR] */
+var WHATSAPP_DO_CLUBE = "";   /* [EDITAR] */
+
+/* menu mobile */
+var menuBtn = document.getElementById('menuBtn');
+var menuMobile = document.getElementById('menuMobile');
+menuBtn.addEventListener('click', function(){
+  var aberto = menuMobile.classList.toggle('aberto');
+  menuBtn.setAttribute('aria-expanded', aberto);
+  menuBtn.textContent = aberto ? '✕' : '☰';
+});
+menuMobile.querySelectorAll('a').forEach(function(a){
+  a.addEventListener('click', function(){
+    menuMobile.classList.remove('aberto');
+    menuBtn.setAttribute('aria-expanded','false');
+    menuBtn.textContent = '☰';
+  });
+});
+
+/* animação leve ao rolar */
+var io = new IntersectionObserver(function(entradas){
+  entradas.forEach(function(e){
+    if(e.isIntersecting){ e.target.classList.add('visivel'); io.unobserve(e.target); }
+  });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+/* botão de WhatsApp */
+var btnWhats = document.getElementById('btnWhats');
+if(WHATSAPP_DO_CLUBE){
+  btnWhats.href = 'https://wa.me/' + WHATSAPP_DO_CLUBE +
+    '?text=' + encodeURIComponent('Olá! Vim pelo site do BIKERS NA ESTRADA M.C - RJ e quero rodar junto.');
+  btnWhats.target = '_blank';
+  btnWhats.textContent = 'Chamar no WhatsApp';
+}else{
+  btnWhats.addEventListener('click', function(ev){
+    ev.preventDefault();
+    alert('WhatsApp do clube: [EDITAR — número ainda não cadastrado]. Fale com a gente pelo Instagram @bikersnaestrada22.');
+  });
+}
+
+/* formulário de contato / Quero Rodar Junto */
+document.getElementById('formContato').addEventListener('submit', function(ev){
+  ev.preventDefault();
+  var f = ev.target, aviso = document.getElementById('formAviso');
+  var assunto = f.assunto.value + ' — ' + f.nome.value;
+  var corpo = 'Nome: ' + f.nome.value + '\nContato: ' + f.contato.value + '\n\n' + f.mensagem.value;
+  if(EMAIL_DO_CLUBE){
+    window.location.href = 'mailto:' + EMAIL_DO_CLUBE +
+      '?subject=' + encodeURIComponent(assunto) + '&body=' + encodeURIComponent(corpo);
+    aviso.textContent = 'Abrindo seu e-mail para enviar a mensagem ao clube...';
+  }else if(WHATSAPP_DO_CLUBE){
+    window.open('https://wa.me/' + WHATSAPP_DO_CLUBE + '?text=' +
+      encodeURIComponent(assunto + '\n' + corpo), '_blank');
+    aviso.textContent = 'Abrindo o WhatsApp do clube com sua mensagem...';
+  }else{
+    aviso.innerHTML = 'E-mail/WhatsApp do clube: <b>[EDITAR]</b>. Por enquanto, chama a gente no ' +
+      '<a href="https://www.instagram.com/bikersnaestrada22" target="_blank" rel="noopener" ' +
+      'style="color:var(--laranja-claro)">Instagram @bikersnaestrada22</a>.';
+  }
+});
+
+/* ano automático no rodapé */
+document.getElementById('ano').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
